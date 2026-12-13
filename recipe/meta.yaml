@@ -4,7 +4,7 @@
 
 package:
   name: r-tabulizerjars
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: 22b93a91e73ba0fbed26f57e6ccf53fc536a6236ba23792b8008d7fffd13b600
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   script: R CMD INSTALL --build .
   rpaths:
